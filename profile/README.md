@@ -47,7 +47,7 @@ Our open-source projects extend that workflow: **opengame** turns 20+ coding age
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 <a href="https://github.com/nexu-io/open-design">open-design</a> · ⭐ <!--stars:nexu-io/open-design-->110.8k<!--/stars-->
+### 🎨 <a href="https://github.com/nexu-io/open-design">open-design</a> · ⭐ <!--stars:nexu-io/open-design-->110.9k<!--/stars-->
 
 The **1st Collaborative AI Design Agent Workspace**. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents.
 
@@ -67,7 +67,7 @@ Build and publish **3D &amp; mini-games** to **WeChat, Douyin, TikTok, Telegram,
 <tr>
 <td width="50%" valign="top">
 
-### ✨ <a href="https://github.com/nexu-io/openmotion">openmotion</a> · ⭐ <!--stars:nexu-io/openmotion-->18.4k<!--/stars-->
+### ✨ <a href="https://github.com/nexu-io/openmotion">openmotion</a> · ⭐ <!--stars:nexu-io/openmotion-->18.6k<!--/stars-->
 
 The **open-source full-stack studio for Opus 5.5 motion video**. **Reverse engineering for any video.** Code video with HTML: recreate, edit, and render. Bring a reference video or social video link, then adapt it with your own brand kit and copy.
 
@@ -96,7 +96,7 @@ The **simplest desktop client for OpenClaw** — bridge your agent to **WeChat �
 </td>
 <td width="50%" valign="top">
 
-### 🌀 <a href="https://github.com/nexu-io/motion-anything">motion-anything</a> · ⭐ <!--stars:nexu-io/motion-anything-->1.1k<!--/stars-->
+### 🌀 <a href="https://github.com/nexu-io/motion-anything">motion-anything</a> · ⭐ <!--stars:nexu-io/motion-anything-->1.2k<!--/stars-->
 
 **The agentic motion layer** — describe the feeling, your AI ships the animation. Chat-native motion editing on **running HTML pages** (component by component) + a launch-video compositor with in-browser MP4 / GIF export, no watermark. **403 motion recipes**, 8 agent engines + BYOK, exports JSON / CSS / React / Lottie / MP4 / GIF.
 
