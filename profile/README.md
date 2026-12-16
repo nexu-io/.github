@@ -39,7 +39,7 @@
 
 Great design takes a team and a shared place to work. **OpenDesign** brings people and AI agents into one workspace to create motion, prototypes, websites, apps, dashboards, presentations, images, and videos. Share work, exchange feedback, and iterate together in the same project.
 
-Our open-source projects extend that workflow: **opengame** turns 20+ coding agents into a full-stack AI game studio to build, remix, and publish 3D & mini-games; **openmotion** recreates, edits, and renders video with your own agents and keys; **nexu** connects your agent to the messaging tools you use. Local-first, with **Apache-2.0 / MIT** projects you can inspect and adapt.
+Our open-source projects extend that workflow: **opengame** turns 20+ coding agents into a full-stack AI game studio to build, remix, and publish 3D & mini-games; **openmotion** recreates, edits, and renders video with your own agents and keys. **OpenDesign TV** turns scripts into short dramas and motion comics. **nexu** connects your agent to the messaging tools you use. Local-first, with **Apache-2.0 / MIT** projects you can inspect and adapt.
 
 ## What we ship
 
@@ -61,6 +61,17 @@ Share work, exchange feedback, and iterate together in one workspace. Start with
 **The Super Game Agent** — the Unity &amp; Unreal for AI agents, with **100+ viral games to remix**. Turn **20+ coding agents** (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio.
 
 Build and publish **3D &amp; mini-games** to **WeChat, Douyin, TikTok, Telegram, itch.io**, and more. **BYOA + BYOK · Three.js · Playable Ads.**
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📺 <a href="https://github.com/nexu-io/opendesign-tv">OpenDesign TV</a>
+
+**An open-source, local-first AI video studio.** Use Codex or Claude Code to break a script into shots on an infinite canvas. Set character and style references across scenes, generate video and voiceovers, then export an MP4 with subtitles.
+
+<a href="https://github.com/nexu-io/opendesign-tv#showcase">Watch short dramas and motion comics</a> · <a href="https://github.com/nexu-io/opendesign-tv#quick-start">Quick start</a>
 
 </td>
 </tr>
