@@ -14,23 +14,23 @@
 
 ---
 
-## 🎮 Featured Launch: OpenGame
+## 📺 Featured Launch: OpenDesign TV
 
 <p align="center">
-  <a href="https://github.com/nexu-io/opengame">
-    <img src="https://raw.githubusercontent.com/nexu-io/opengame/main/docs/readme/opengame-hero.webp" width="100%" alt="OpenGame — The Super Game Agent">
+  <a href="https://github.com/nexu-io/opendesign-tv">
+    <img src="https://raw.githubusercontent.com/nexu-io/opendesign-tv/main/docs/assets/readme/opentv-hero.webp" width="100%" alt="OpenDesign TV — an open-source AI video studio for short dramas, motion comics, and films">
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/nexu-io/opengame">OpenGame</a></strong> — <strong>The Super Game Agent</strong>, the Unity &amp; Unreal for AI agents, with <strong>100+ viral games to remix</strong>.<br>
-  Turn <strong>20+ coding agents</strong> (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D &amp; mini-games to <strong>WeChat, Douyin, TikTok, Telegram, itch.io</strong>, and more.
+  <strong><a href="https://github.com/nexu-io/opendesign-tv">OpenDesign TV</a></strong> — the <strong>open-source, local-first alternative to Higgsfield &amp; LibTV</strong>.<br>
+  Turn scripts into <strong>short dramas, motion comics, and AI films</strong>. Direct each shot on an infinite canvas with your choice of <strong>22 coding agents</strong>, including Codex, Claude Code, and DeepSeek.
 </p>
 
 <p align="center">
-  <a href="https://github.com/nexu-io/opengame"><strong>⭐ Explore &amp; Star OpenGame →</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/nexu-io/opengame#quick-start">⚡ Quick Start</a> &nbsp;·&nbsp;
-  <a href="https://github.com/nexu-io/opengame#showcase">🕹️ Playable Templates</a>
+  <a href="https://github.com/nexu-io/opendesign-tv"><strong>⭐ Explore &amp; Star OpenDesign TV →</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nexu-io/opendesign-tv#quick-start">⚡ Quick Start</a> &nbsp;·&nbsp;
+  <a href="https://github.com/nexu-io/opendesign-tv#showcase">🎬 Watch the Showcase</a>
 </p>
 
 ---
@@ -65,7 +65,7 @@ Build and publish **3D &amp; mini-games** to **WeChat, Douyin, TikTok, Telegram,
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📺 <a href="https://github.com/nexu-io/opendesign-tv">OpenDesign TV</a>
 
@@ -74,8 +74,6 @@ Build and publish **3D &amp; mini-games** to **WeChat, Douyin, TikTok, Telegram,
 <a href="https://github.com/nexu-io/opendesign-tv#showcase">Watch short dramas and motion comics</a> · <a href="https://github.com/nexu-io/opendesign-tv#quick-start">Quick start</a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ✨ <a href="https://github.com/nexu-io/openmotion">openmotion</a> · ⭐ <!--stars:nexu-io/openmotion-->20k<!--/stars-->
@@ -87,6 +85,8 @@ The **open-source full-stack studio for Opus 5.5 motion video**. **Reverse engin
 🌐 <a href="https://open-design.ai/motion/">open-design.ai/motion</a>
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🎬 <a href="https://github.com/nexu-io/html-video">html-video</a> · ⭐ <!--stars:nexu-io/html-video-->5k<!--/stars-->
@@ -96,8 +96,6 @@ The **open-source full-stack studio for Opus 5.5 motion video**. **Reverse engin
 🌐 <a href="https://open-design.ai/html-video">open-design.ai/html-video</a>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🦞 <a href="https://github.com/nexu-io/nexu">nexu</a> · ⭐ <!--stars:nexu-io/nexu-->3.3k<!--/stars-->
@@ -105,11 +103,16 @@ The **open-source full-stack studio for Opus 5.5 motion video**. **Reverse engin
 The **simplest desktop client for OpenClaw** — bridge your agent to **WeChat · Feishu · Slack · Discord** in one click. Works with Claude Code, Codex, and any LLM. BYOK, OAuth, local-first — chat from your phone 24/7.
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🌀 <a href="https://github.com/nexu-io/motion-anything">motion-anything</a> · ⭐ <!--stars:nexu-io/motion-anything-->1.2k<!--/stars-->
 
 **The agentic motion layer** — describe the feeling, your AI ships the animation. Chat-native motion editing on **running HTML pages** (component by component) + a launch-video compositor with in-browser MP4 / GIF export, no watermark. **403 motion recipes**, 8 agent engines + BYOK, exports JSON / CSS / React / Lottie / MP4 / GIF.
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
