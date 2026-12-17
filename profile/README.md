@@ -14,23 +14,23 @@
 
 ---
 
-## 📺 Featured Launch: OpenDesign TV
+## 📺 Featured Launch: OpenTV
 
 <p align="center">
-  <a href="https://github.com/nexu-io/opendesign-tv">
-    <img src="https://raw.githubusercontent.com/nexu-io/opendesign-tv/main/docs/assets/readme/opentv-hero.webp" width="100%" alt="OpenDesign TV — an open-source AI video studio for short dramas, motion comics, and films">
+  <a href="https://github.com/nexu-io/opentv">
+    <img src="https://raw.githubusercontent.com/nexu-io/opentv/main/docs/assets/readme/opentv-hero.webp" width="100%" alt="OpenTV — an open-source AI video studio for short dramas, motion comics, and films">
   </a>
 </p>
 
 <p align="center">
-  <strong><a href="https://github.com/nexu-io/opendesign-tv">OpenDesign TV</a></strong> — the <strong>open-source, local-first alternative to Higgsfield &amp; LibTV</strong>.<br>
+  <strong><a href="https://github.com/nexu-io/opentv">OpenTV</a></strong> — the <strong>open-source, local-first alternative to Higgsfield &amp; LibTV</strong>.<br>
   Turn scripts into <strong>short dramas, motion comics, and AI films</strong>. Direct each shot on an infinite canvas with your choice of <strong>22 coding agents</strong>, including Codex, Claude Code, and DeepSeek.
 </p>
 
 <p align="center">
-  <a href="https://github.com/nexu-io/opendesign-tv"><strong>⭐ Explore &amp; Star OpenDesign TV →</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/nexu-io/opendesign-tv#quick-start">⚡ Quick Start</a> &nbsp;·&nbsp;
-  <a href="https://github.com/nexu-io/opendesign-tv#showcase">🎬 Watch the Showcase</a>
+  <a href="https://github.com/nexu-io/opentv"><strong>⭐ Explore &amp; Star OpenTV →</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/nexu-io/opentv#quick-start">⚡ Quick Start</a> &nbsp;·&nbsp;
+  <a href="https://github.com/nexu-io/opentv#showcase">🎬 Watch the Showcase</a>
 </p>
 
 ---
@@ -39,7 +39,7 @@
 
 Great design takes a team and a shared place to work. **OpenDesign** brings people and AI agents into one workspace to create motion, prototypes, websites, apps, dashboards, presentations, images, and videos. Share work, exchange feedback, and iterate together in the same project.
 
-Our open-source projects extend that workflow: **opengame** turns 20+ coding agents into a full-stack AI game studio to build, remix, and publish 3D & mini-games; **openmotion** recreates, edits, and renders video with your own agents and keys. **OpenDesign TV** turns scripts into short dramas and motion comics. **nexu** connects your agent to the messaging tools you use. Local-first, with **Apache-2.0 / MIT** projects you can inspect and adapt.
+Our open-source projects extend that workflow: **opengame** turns 20+ coding agents into a full-stack AI game studio to build, remix, and publish 3D & mini-games; **openmotion** recreates, edits, and renders video with your own agents and keys. **OpenTV** turns scripts into short dramas and motion comics. **nexu** connects your agent to the messaging tools you use. Local-first, with **Apache-2.0 / MIT** projects you can inspect and adapt.
 
 ## What we ship
 
@@ -67,11 +67,11 @@ Build and publish **3D &amp; mini-games** to **WeChat, Douyin, TikTok, Telegram,
 <tr>
 <td width="50%" valign="top">
 
-### 📺 <a href="https://github.com/nexu-io/opendesign-tv">OpenDesign TV</a>
+### 📺 <a href="https://github.com/nexu-io/opentv">OpenTV</a>
 
 **An open-source, local-first AI video studio.** Use Codex or Claude Code to break a script into shots on an infinite canvas. Set character and style references across scenes, generate video and voiceovers, then export an MP4 with subtitles.
 
-<a href="https://github.com/nexu-io/opendesign-tv#showcase">Watch short dramas and motion comics</a> · <a href="https://github.com/nexu-io/opendesign-tv#quick-start">Quick start</a>
+<a href="https://github.com/nexu-io/opentv#showcase">Watch short dramas and motion comics</a> · <a href="https://github.com/nexu-io/opentv#quick-start">Quick start</a>
 
 </td>
 <td width="50%" valign="top">
