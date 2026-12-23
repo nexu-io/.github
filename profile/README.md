@@ -13,7 +13,7 @@
 </p>
 
 > [!TIP]
-> **☁️ Try every OpenDesign studio online — zero local install required:** **[OpenDesign Cloud](https://open-design.ai/studio?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile)** · **[Motion Studio](https://open-design.ai/studio/motion?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile_motion)** · **[Game Studio](https://open-design.ai/studio/game?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile_game)** · **[Short Drama / OpenTV](https://open-design.ai/studio/short-drama?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile_tv)**
+> **☁️ Try every OpenDesign studio online — zero local install required:** **[OpenDesign Cloud](https://open-design.ai/?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile)** · **[Motion Studio](https://open-design.ai/studio/motion?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile_motion)** · **[Game Studio](https://open-design.ai/studio/game?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile_game)** · **[Short Drama / OpenTV](https://open-design.ai/studio/short-drama?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile_tv)**
 
 ---
 
@@ -54,7 +54,7 @@ Our open-source projects extend that workflow: **opengame** turns 20+ coding age
 
 The **1st Collaborative AI Design Agent Workspace**. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents.
 
-Share work, exchange feedback, and iterate together in one workspace. Start with your coding agent or <a href="https://open-design.ai/studio?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile_body">OpenDesign Cloud</a>, and build on skills, design templates, design systems, and plugins.
+Share work, exchange feedback, and iterate together in one workspace. Start with your coding agent or <a href="https://open-design.ai/?utm_source=github&utm_medium=referral&utm_campaign=repo_to_cloud&utm_content=org_profile_body">OpenDesign Cloud</a>, and build on skills, design templates, design systems, and plugins.
 
 </td>
 <td width="50%" valign="top">
