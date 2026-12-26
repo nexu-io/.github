@@ -50,7 +50,7 @@ Our open-source projects extend that workflow: **opengame** turns 20+ coding age
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 <a href="https://github.com/nexu-io/open-design">open-design</a> · ⭐ <!--stars:nexu-io/open-design-->113.4k<!--/stars-->
+### 🎨 <a href="https://github.com/nexu-io/open-design">open-design</a> · ⭐ <!--stars:nexu-io/open-design-->113.6k<!--/stars-->
 
 The **1st Collaborative AI Design Agent Workspace**. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents.
 
@@ -79,7 +79,7 @@ Build and publish **3D &amp; mini-games** to **WeChat, Douyin, TikTok, Telegram,
 </td>
 <td width="50%" valign="top">
 
-### ✨ <a href="https://github.com/nexu-io/openmotion">openmotion</a> · ⭐ <!--stars:nexu-io/openmotion-->20.8k<!--/stars-->
+### ✨ <a href="https://github.com/nexu-io/openmotion">openmotion</a> · ⭐ <!--stars:nexu-io/openmotion-->21k<!--/stars-->
 
 The **open-source full-stack studio for Opus 5.5 motion video**. **Reverse engineering for any video.** Code video with HTML: recreate, edit, and render. Bring a reference video or social video link, then adapt it with your own brand kit and copy.
 
